@@ -1,0 +1,5 @@
+import qrcode
+data = input("QR kod için veri girin: ")
+img = qrcode.make(data)
+img.save("qrcode.png")
+print("QR kod kaydedildi.")
